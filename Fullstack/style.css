@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#container {
+    width: 1000px;
+    height: 550px;
+    background: #ffffff;
+    border-radius: 15px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+#usuario {
+    flex: 1.2;
+    background: #f1f5f9;
+    padding: 25px;
+    overflow-y: auto;
+}
+
+#usuario h1 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+#lista-usuario {
+    list-style: none;
+}
+
+#lista-usuario li {
+    background: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border-left: 5px solid #3b82f6;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#lista-usuario button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    width: fit-content;
+}
+
+#lista-usuario button:first-of-type {
+    background: #f59e0b;
+    color: white;
+}
+
+#lista-usuario button:first-of-type:hover {
+    background: #d97706;
+}
+
+#lista-usuario button:last-of-type {
+    background: #ef4444;
+    color: white;
+}
+
+#lista-usuario button:last-of-type:hover {
+    background: #dc2626;
+}
+
+#usuario-cadastro {
+    flex: 1;
+    padding: 30px;
+    background: #ffffff;
+}
+
+#usuario-cadastro h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 6px rgba(59,130,246,0.3);
+}
+
+#usuario-cadastro button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cadastrar {
+    background: #22c55e;
+    color: white;
+}
+
+#cadastrar:hover {
+    background: #16a34a;
+}
+
+#atualizar {
+    background: #3b82f6;
+    color: white;
+}
+
+#atualizar:hover {
+    background: #2563eb;
+}
+
+@media (max-width: 900px) {
+    #container {
+        flex-direction: column;
+        height: auto;
+        width: 95%;
+    }
+}
